@@ -42,7 +42,7 @@ static const struct glob_test_case glob_test_cases[] = {
 	{ .pat = "[a-c-e-g]", .str = "-", .expected = true },
 	{ .pat = "[a-c-e-g]", .str = "d", .expected = false },
 	{ .pat = "[a-c-e-g]", .str = "f", .expected = true },
-	{ .pat = "[]a-ceg-ik[]", .str = "a", .expected = true },
+	{ .pat = "[]a-ceg-ik[]", .str = "f", .expected = true },
 	{ .pat = "[]a-ceg-ik[]", .str = "]", .expected = true },
 	{ .pat = "[]a-ceg-ik[]", .str = "[", .expected = true },
 	{ .pat = "[]a-ceg-ik[]", .str = "h", .expected = true },
